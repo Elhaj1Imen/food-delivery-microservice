@@ -1,0 +1,43 @@
+# Build Maven
+target/
+*.class
+*.jar
+*.war
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.springBeans
+.sts4-cache/
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/
+nbbuild/
+nbdist/
+
+# Fichiers générés
+HELP.md
+*.log
+
+# Maven wrapper (le jar est téléchargé automatiquement)
+.mvn/wrapper/maven-wrapper.jar
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Secrets et configuration locale
+.env
+*.env
+application-local.yml
+application-local.properties
